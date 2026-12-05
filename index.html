@@ -1,0 +1,117 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport"
+        content="width=device-width, initial-scale=1.0">
+  <meta name="description"
+        content="Portfolio of Deeksha, a BCA student in Bengaluru.">
+  <title>Deeksha | Portfolio</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="site-header">
+    <h1>Deeksha</h1>
+    <p>BCA student in Bengaluru who builds software and data
+       projects.</p>
+    <nav aria-label="Main menu">
+      <ul>
+        <li><a href="#about">About</a></li>
+        <li><a href="#skills">Skills</a></li>
+        <li><a href="#projects">Projects</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main>
+    <section id="about">
+      <h2>About me</h2>
+      <img src="images/profile.png"
+           width="160" height="160"
+           alt="Letter D on a dark circle as a profile picture">
+      <div>
+        <p>I am a final-year BCA student (2023 to 2026) at
+           Maharani Lakshmi Ammanni College in Bengaluru. I
+           enjoy turning data into useful answers and building
+           small web pages and programs.</p>
+        <p>I am looking for an entry-level role where I can
+           <strong>write code, test it and keep
+           learning</strong>.</p>
+      </div>
+    </section>
+
+    <section id="skills">
+      <h2>Skills</h2>
+      <ul>
+        <li>Python</li>
+        <li>Java</li>
+        <li>C</li>
+        <li>HTML, CSS and JavaScript</li>
+        <li>MySQL</li>
+        <li>Power BI</li>
+      </ul>
+    </section>
+
+    <section id="projects">
+      <h2>Projects</h2>
+      <article class="card">
+        <img src="images/project-flight-delay.png"
+             width="640" height="360"
+             alt="Bar chart of flight delays over seven days">
+        <h3>Flight Delay Prediction</h3>
+        <p>A machine learning project that predicts whether a
+           flight will be delayed.</p>
+        <a href="https://github.com/sanesh2310-png">
+          See my GitHub</a>
+      </article>
+      <article class="card">
+        <img src="images/project-customer-churn.png"
+             width="640" height="360"
+             alt="Line chart of customers staying, falling over time">
+        <h3>Customer Churn Prediction</h3>
+        <p>A model that finds which customers are likely to
+           stop using a service.</p>
+        <a href="https://github.com/sanesh2310-png">
+          See my GitHub</a>
+      </article>
+      <article class="card">
+        <img src="images/project-ecommerce-dashboard.png"
+             width="640" height="360"
+             alt="Dashboard with three tiles above a sales bar chart">
+        <h3>E-Commerce Sales Dashboard</h3>
+        <p>A Python, SQL and Power BI dashboard about online
+           sales in India.</p>
+        <a href="https://github.com/sanesh2310-png">
+          See my GitHub</a>
+      </article>
+    </section>
+
+    <section id="contact">
+      <h2>Contact me</h2>
+      <form action="#" method="post">
+        <label for="name">Your name</label>
+        <input type="text" id="name" name="name"
+               placeholder="Full name" required>
+
+        <label for="email">Your email</label>
+        <input type="email" id="email" name="email"
+               placeholder="you@example.com" required>
+
+        <label for="message">Message</label>
+        <textarea id="message" name="message" rows="5"
+                  placeholder="How can I help?"
+                  required></textarea>
+
+        <button type="submit">Send message</button>
+      </form>
+    </section>
+  </main>
+
+  <footer>
+    <p>Deeksha, Bengaluru, India</p>
+    <p><small>Built with HTML as part of a web development
+       internship.</small></p>
+  </footer>
+</body>
+</html>
