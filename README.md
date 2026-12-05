@@ -45,7 +45,4 @@ web-dev-internship-week1/
 
 Open the folder in VS Code and open `index.html` in a browser (or use the Live Server extension). No installation is needed.
 
-## Notes
 
-- The images are simple illustrations; replace `images/profile.png` with a real photo if you like and keep the alt text meaningful.
-- The contact form has no backend yet. It uses `action="#"`, so it does not send messages. Sending needs a server, which comes in a later week.
